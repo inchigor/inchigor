@@ -1,12 +1,3 @@
-<p>
-  <a href="https://inchigor.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-      <img src="assets/banner.svg" width="100%" alt="inchigor">
-    </picture>
-  </a>
-</p>
-
 # I build tools I actually use.
 
 I'm a **technical and product support** specialist with Web3 experience at **1inch Labs** and **Poloniex**, covering troubleshooting, customer support, and community management across exchanges and DeFi. I also build and share small open-source tools for problems I run into myself.
